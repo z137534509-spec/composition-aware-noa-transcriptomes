@@ -2,6 +2,10 @@
 
 This repository supports the revised manuscript, **“Composition-aware analysis of public testis transcriptomes identifies reproducible tissue-state signatures in nonobstructive azoospermia.”** It contains the analysis code, fixed gene sets, sample maps, processed result tables, and figure source data used for the R1 revision.
 
+## Archived release
+
+The R1 release is permanently archived in Zenodo: **DOI: [10.5281/zenodo.22131656](https://doi.org/10.5281/zenodo.22131656)** (version `v1.0.1-r1`).
+
 ## Revision analyses included
 
 - `code/26_external_oa_signature_validation.R`: independent, within-cohort rank-based evaluation of fixed germline and stromal/macrophage-associated signatures, and their tissue-state score, in OA comparator cohorts GSE145467 and GSE9210.
