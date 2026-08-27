@@ -1,0 +1,11 @@
+data.table
+edgeR
+limma
+Seurat
+ggplot2
+patchwork
+fgsea
+msigdbr
+org.Hs.eg.db
+AnnotationDbi
+nnls

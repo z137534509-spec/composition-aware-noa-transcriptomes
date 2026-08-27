@@ -1,0 +1,17 @@
+{
+  "title": "Composition-aware analysis of public testis transcriptomes identifies reproducible tissue-state signatures in nonobstructive azoospermia",
+  "description": "Reproducibility materials for the R1 revision: analysis code, fixed gene sets, sample maps, processed results, and figure source data derived from public GEO studies.",
+  "creators": [
+    {
+      "name": "Zhang, Zhibang"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "nonobstructive azoospermia",
+    "testis transcriptomics",
+    "reproducibility",
+    "GEO"
+  ],
+  "access_right": "open"
+}

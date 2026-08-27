@@ -1,0 +1,7 @@
+source,feature,direction_value,note,source_label,direction
+Curated module,Mito/OXPHOS module,-0.46620343877643,Delta score,"Curated
+module",Negative
+Hallmark GSEA,Oxidative phosphorylation,-0.446213164253534,FDR=1,"Hallmark
+GSEA",Negative
+GO BP GSEA,Oxidative phosphorylation,1.92541658789208,FDR=5.7e-05,"GO BP
+GSEA",Positive

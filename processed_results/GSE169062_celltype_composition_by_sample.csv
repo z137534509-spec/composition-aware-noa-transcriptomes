@@ -1,0 +1,41 @@
+sample,donor,analysis_group,marker_supported_cell_type,n_cells,total_cells_sample,fraction
+I1,Infertile1,Idiopathic infertility,Endothelial,256,3231,0.07923243577839678
+I1,Infertile1,Idiopathic infertility,Leydig,681,3231,0.2107706592386258
+I1,Infertile1,Idiopathic infertility,Low_confidence,220,3231,0.06809037449705974
+I1,Infertile1,Idiopathic infertility,Macrophage,129,3231,0.039925719591457756
+I1,Infertile1,Idiopathic infertility,Meiotic_germ_cell,9,3231,0.002785515320334262
+I1,Infertile1,Idiopathic infertility,Myoid_Stromal,1649,3231,0.5103683070256887
+I1,Infertile1,Idiopathic infertility,Postmeiotic_germ_cell,25,3231,0.00773754255648406
+I1,Infertile1,Idiopathic infertility,Proliferating,48,3231,0.014856081708449397
+I1,Infertile1,Idiopathic infertility,Sertoli,32,3231,0.009904054472299598
+I1,Infertile1,Idiopathic infertility,Spermatogonia,2,3231,0.0006190034045187249
+I1,Infertile1,Idiopathic infertility,T_NK,180,3231,0.055710306406685235
+I2,Infertile2,Idiopathic infertility,Endothelial,29,3030,0.00957095709570957
+I2,Infertile2,Idiopathic infertility,Germ_cell,1,3030,0.00033003300330033004
+I2,Infertile2,Idiopathic infertility,Leydig,6,3030,0.0019801980198019802
+I2,Infertile2,Idiopathic infertility,Low_confidence,70,3030,0.0231023102310231
+I2,Infertile2,Idiopathic infertility,Macrophage,46,3030,0.015181518151815182
+I2,Infertile2,Idiopathic infertility,Meiotic_germ_cell,5,3030,0.0016501650165016502
+I2,Infertile2,Idiopathic infertility,Myoid_Stromal,343,3030,0.1132013201320132
+I2,Infertile2,Idiopathic infertility,Postmeiotic_germ_cell,2467,3030,0.8141914191419142
+I2,Infertile2,Idiopathic infertility,Proliferating,57,3030,0.01881188118811881
+I2,Infertile2,Idiopathic infertility,Spermatogonia,4,3030,0.0013201320132013201
+I2,Infertile2,Idiopathic infertility,T_NK,2,3030,0.0006600660066006601
+K1,Klinefelter1,KS,Endothelial,611,4145,0.1474065138721351
+K1,Klinefelter1,KS,Leydig,438,4145,0.10566948130277443
+K1,Klinefelter1,KS,Low_confidence,245,4145,0.05910735826296743
+K1,Klinefelter1,KS,Macrophage,83,4145,0.020024125452352232
+K1,Klinefelter1,KS,Mast,1,4145,0.00024125452352231604
+K1,Klinefelter1,KS,Myoid_Stromal,2510,4145,0.6055488540410132
+K1,Klinefelter1,KS,Proliferating,31,4145,0.007478890229191798
+K1,Klinefelter1,KS,Sertoli,144,4145,0.03474065138721351
+K1,Klinefelter1,KS,T_NK,82,4145,0.019782870928829917
+K2,Klinefelter2,KS,Endothelial,78,284,0.2746478873239437
+K2,Klinefelter2,KS,Leydig,7,284,0.02464788732394366
+K2,Klinefelter2,KS,Low_confidence,16,284,0.056338028169014086
+K2,Klinefelter2,KS,Macrophage,14,284,0.04929577464788732
+K2,Klinefelter2,KS,Mast,2,284,0.007042253521126761
+K2,Klinefelter2,KS,Myoid_Stromal,147,284,0.5176056338028169
+K2,Klinefelter2,KS,Proliferating,3,284,0.01056338028169014
+K2,Klinefelter2,KS,Sertoli,7,284,0.02464788732394366
+K2,Klinefelter2,KS,T_NK,10,284,0.035211267605633804

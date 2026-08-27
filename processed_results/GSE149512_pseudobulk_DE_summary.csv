@@ -1,0 +1,10 @@
+cell_type,status,n_normal,n_noa,genes_tested,fdr05_up,fdr05_down,top_gene,top_logFC,top_FDR
+Endothelial,tested,3,7,8728,3,275,AKAP3,-6.17607681024983,5.59255191696438e-05
+Leydig,skipped_insufficient_samples,0,0,,,,,,
+Macrophage,skipped_insufficient_samples,2,7,,,,,,
+Myoid_Stromal,tested,5,7,14916,206,1292,CCDC168,-6.42931022091708,9.59366412824158e-07
+Sertoli,skipped_insufficient_samples,0,7,,,,,,
+Spermatid,skipped_insufficient_samples,5,1,,,,,,
+Spermatocyte,skipped_insufficient_samples,5,0,,,,,,
+Spermatogonia,tested,3,3,10766,3506,4744,IL1RL1,10.027068569575,4.11931901782882e-22
+T_NK,skipped_insufficient_samples,0,7,,,,,,

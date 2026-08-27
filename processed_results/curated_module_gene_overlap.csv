@@ -1,0 +1,11 @@
+module_a,module_b,genes_a,genes_b,overlap_n,overlap_genes,overlap_fraction_min_module
+BTB_niche,Germ_cell_meiosis,12,15,0,"",0
+BTB_niche,Mito_OXPHOS,12,19,0,"",0
+BTB_niche,Sertoli_support,12,12,4,CLDN11;GJA1;KITLG;GDNF,0.333333333333333
+BTB_niche,Stress_senescence,12,12,0,"",0
+Germ_cell_meiosis,Mito_OXPHOS,15,19,0,"",0
+Germ_cell_meiosis,Sertoli_support,15,12,0,"",0
+Germ_cell_meiosis,Stress_senescence,15,12,0,"",0
+Mito_OXPHOS,Sertoli_support,19,12,0,"",0
+Mito_OXPHOS,Stress_senescence,19,12,0,"",0
+Sertoli_support,Stress_senescence,12,12,0,"",0

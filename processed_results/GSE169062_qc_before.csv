@@ -1,0 +1,5 @@
+sample,donor,analysis_group,cells_before,median_nFeature_RNA,median_nCount_RNA,median_percent_mt,p95_percent_mt
+I1,Infertile1,Idiopathic infertility,3301,1025.0,2032.0,3.951975987993997,14.285714285714285
+I2,Infertile2,Idiopathic infertility,3054,1537.0,4191.0,0.9719698022944763,7.782993485281231
+K1,Klinefelter1,KS,4216,1667.0,4354.5,4.140446419272966,15.853245793009751
+K2,Klinefelter2,KS,285,1880.0,5278.0,3.4562211981566824,11.939387715268765

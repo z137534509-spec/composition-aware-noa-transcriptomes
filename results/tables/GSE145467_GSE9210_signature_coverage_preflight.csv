@@ -1,0 +1,5 @@
+accession,top_markers_per_celltype,signature,n_fixed_genes,n_genes_present,coverage
+GSE145467,15,Germline,15,15,1
+GSE145467,15,Somatic_stromal_immune,30,30,1
+GSE9210,15,Germline,15,14,0.933333333333333
+GSE9210,15,Somatic_stromal_immune,30,27,0.9

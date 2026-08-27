@@ -1,0 +1,5 @@
+sample,donor,group,analysis_group,geo_accessions,notes
+K1,Klinefelter1,Klinefelter syndrome,KS,GSM5175967;GSM5175968,Two technical replicates merged in the published matrix
+K2,Klinefelter2,Klinefelter syndrome,KS,GSM5175972;GSM5175973,Two technical replicates merged in the published matrix; low cell count
+I1,Infertile1,Idiopathic male infertility,Idiopathic infertility,GSM5175969;GSM5175970,Two technical replicates merged in the published matrix
+I2,Infertile2,Idiopathic male infertility,Idiopathic infertility,GSM5175971,Single sample in the published matrix

@@ -1,0 +1,12 @@
+# Local R and operating-system artefacts
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+
+# Temporary files and downloaded source expression files
+*.tmp
+*.temp
+raw_data/
+downloaded_data/

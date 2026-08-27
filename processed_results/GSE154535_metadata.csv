@@ -1,0 +1,5 @@
+file,sample,donor,group,analysis_group,sample_short
+data/raw/GSE154535/GSM4673006_donor1_iNOA_counts.tsv.gz,GSM4673006,donor1,iNOA,iNOA,iNOA1
+data/raw/GSE154535/GSM4673007_donor2_iNOA_counts.tsv.gz,GSM4673007,donor2,iNOA,iNOA,iNOA2
+data/raw/GSE154535/GSM4673008_donor3_iNOA_counts.tsv.gz,GSM4673008,donor3,iNOA,iNOA,iNOA3
+data/raw/GSE154535/GSM4673009_donorOA_counts.tsv.gz,GSM4673009,donorOA,OA,OA,OA

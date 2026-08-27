@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use these materials, please cite the associated manuscript.
+title: Composition-aware analysis of public testis transcriptomes identifies reproducible tissue-state signatures in nonobstructive azoospermia
+authors:
+  - family-names: Zhang
+    given-names: Zhibang
+date-released: 2026-08-27
+license: MIT

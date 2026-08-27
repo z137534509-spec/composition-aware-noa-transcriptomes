@@ -1,0 +1,3 @@
+source_table,analysis,effect_label,effect,p_value
+GSE216907_module_stats.csv,two-group t test on module scores,delta_NOA_minus_Control,0.611570894240231,0.0391934964853005
+GSE216907_module_composition_sensitivity.csv,unadjusted linear model coefficient,group_coef_NOA_vs_Control,0.611570894240232,0.0190700627459136

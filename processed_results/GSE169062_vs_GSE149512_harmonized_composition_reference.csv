@@ -1,0 +1,33 @@
+reference_group,harmonized_cell_type,mean_fraction,donors,dataset
+NOA,Endothelial,0.045769109071298206,7,GSE149512 reference
+NOA,Germ_cell,0.03319804768303737,7,GSE149512 reference
+NOA,Leydig,0.005483235315420529,7,GSE149512 reference
+NOA,Macrophage,0.07246244000756467,7,GSE149512 reference
+NOA,Myoid_Stromal,0.7284140829515631,7,GSE149512 reference
+NOA,Sertoli,0.09320038746171025,7,GSE149512 reference
+NOA,T_NK,0.021472697509405596,7,GSE149512 reference
+Normal,Endothelial,0.0124743494975007,5,GSE149512 reference
+Normal,Germ_cell,0.9241811955779365,5,GSE149512 reference
+Normal,Leydig,0.0011273123613629002,5,GSE149512 reference
+Normal,Macrophage,0.01160411994566252,5,GSE149512 reference
+Normal,Myoid_Stromal,0.04787472500275082,5,GSE149512 reference
+Normal,Sertoli,0.0017866243607252397,5,GSE149512 reference
+Normal,T_NK,0.0011895915675765,4,GSE149512 reference
+Idiopathic infertility,Endothelial,0.044401696437053176,2,GSE169062 external pathology
+Idiopathic infertility,Germ_cell,0.41431690522812725,2,GSE169062 external pathology
+Idiopathic infertility,Leydig,0.1063754286292139,2,GSE169062 external pathology
+Idiopathic infertility,Low_confidence,0.04559634236404142,2,GSE169062 external pathology
+Idiopathic infertility,Macrophage,0.02755361887163647,2,GSE169062 external pathology
+Idiopathic infertility,Myoid_Stromal,0.31178481357885096,2,GSE169062 external pathology
+Idiopathic infertility,Proliferating,0.016833981448284102,2,GSE169062 external pathology
+Idiopathic infertility,Sertoli,0.009904054472299598,1,GSE169062 external pathology
+Idiopathic infertility,T_NK,0.028185186206642947,2,GSE169062 external pathology
+KS,Endothelial,0.2110272005980394,2,GSE169062 external pathology
+KS,Leydig,0.06515868431335904,2,GSE169062 external pathology
+KS,Low_confidence,0.05772269321599076,2,GSE169062 external pathology
+KS,Macrophage,0.03465995005011978,2,GSE169062 external pathology
+KS,Mast,0.0036417540223245386,2,GSE169062 external pathology
+KS,Myoid_Stromal,0.5615772439219151,2,GSE169062 external pathology
+KS,Proliferating,0.00902113525544097,2,GSE169062 external pathology
+KS,Sertoli,0.029694269355578583,2,GSE169062 external pathology
+KS,T_NK,0.02749706926723186,2,GSE169062 external pathology

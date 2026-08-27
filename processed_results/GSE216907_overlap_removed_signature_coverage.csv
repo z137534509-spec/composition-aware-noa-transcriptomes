@@ -1,0 +1,6 @@
+cell_type,original_signature_genes,retained_after_excluding_curated_module_genes,retained_in_bulk,removed_genes
+Spermatid,50,50,17,""
+Spermatocyte,50,47,37,DMC1;TEX101;SPO11
+Spermatogonia,50,50,46,""
+Macrophage,50,50,50,""
+Myoid_Stromal,50,50,47,""

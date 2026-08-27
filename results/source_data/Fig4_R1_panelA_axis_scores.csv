@@ -1,0 +1,15 @@
+sample,Sample_title,group,analysis_group,remodeling_axis_original
+GSM6697637,Non-Obstructive Azoospermia [NOA1],NOA,NOA,0.902545985745319
+GSM6697638,Non-Obstructive Azoospermia [NOA2],NOA,NOA,1.24486313381901
+GSM6697639,Non-Obstructive Azoospermia [NOA3],NOA,NOA,0.935473633286256
+GSM6697640,Non-Obstructive Azoospermia [NOA4],NOA,NOA,1.5189938740024
+GSM6697641,Non-Obstructive Azoospermia [NOA5],NOA,NOA,0.384180968777649
+GSM6697642,Non-Obstructive Azoospermia [NOA6],NOA,NOA,0.0982161801087105
+GSM6697643,Non-Obstructive Azoospermia [NOA7],NOA,NOA,-0.138120994461359
+GSM6697644,Non-Obstructive Azoospermia [NOA8],NOA,NOA,1.05291953092543
+GSM6697645,Obstructive azoospermia [OA1],OA,Control,-1.21884483171828
+GSM6697646,Obstructive azoospermia [OA2],OA,Control,-0.821422946046241
+GSM6697647,Varicocele [VA1],VA,Control,-1.03184216709264
+GSM6697648,Varicocele [VA2],VA,Control,-1.21672742311862
+GSM6697649,Normal [CN1],Normal,Control,-0.86962245463411
+GSM6697650,Normal [AN1],Normal,Control,-0.840612489593517

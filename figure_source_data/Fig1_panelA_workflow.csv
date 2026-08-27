@@ -1,0 +1,17 @@
+step,xmin,xmax,title,body
+1,1.95,2.85,"Germline
+retention","Estimate residual
+meiotic/postmeiotic
+programs first"
+2,3.05,3.95,"Somatic/stromal
+remodelling","Separate mixture
+shift from apparent
+pathway change"
+3,4.15,5.05,"Arrested
+cell state","Read retained
+germ-cell programs
+by subtype"
+4,5.25,6.15,"Bounded
+hypotheses","Keep niche, immune,
+BTB and OXPHOS
+claims cautious"

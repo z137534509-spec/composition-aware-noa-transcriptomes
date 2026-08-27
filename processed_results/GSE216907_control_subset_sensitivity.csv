@@ -1,0 +1,45 @@
+control_set,control_diagnoses,outcome,n_noa,n_control,mean_noa,mean_control,delta_noa_minus_control,p_value,inference_role,FDR_within_control_set
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,Spermatid_signature_score,8,6,-0.714844820264664,0.953126427019553,-1.66797124728422,0.00241464891375885,sensitivity_support,0.00442685634189122
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,Spermatocyte_signature_score,8,6,-0.510702911646165,0.68093721552822,-1.19164012717438,0.106583169574888,sensitivity_support,0.130268318369307
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,Macrophage_signature_score,8,6,0.5170713906693,-0.689428520892401,1.2064999115617,0.00241464891375885,sensitivity_support,0.00442685634189122
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,Myoid_Stromal_signature_score,8,6,0.40668869749018,-0.542251596653574,0.948940294143754,0.00813202189888184,sensitivity_support,0.0127788915553857
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,germline_axis_original,8,6,-0.74546037247433,0.993947163299105,-1.73940753577344,0.00241464891375885,sensitivity_support,0.00442685634189122
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,stromal_immune_axis_original,8,6,0.653638352931595,-0.871517803908794,1.52515615684039,0.00241464891375885,sensitivity_support,0.00442685634189122
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,remodeling_axis_original,8,6,0.749884039025427,-0.999845385367235,1.74972942439266,0.00241464891375885,sensitivity_support,0.00442685634189122
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,Germ_cell_meiosis,8,6,-0.661759785921983,0.882346381229311,-1.54410616715129,0.00241464891375885,sensitivity_support,0.00442685634189122
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,BTB_niche,8,6,0.262101811817242,-0.349469082422989,0.611570894240232,0.0169246884684532,sensitivity_support,0.0232714466441231
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,Stress_senescence,8,6,0.270483520365399,-0.360644693820532,0.63112821418593,0.137638255108183,sensitivity_support,0.151402080619001
+all_non_noa,Obstructive azoospermia; Varicocele; Normal,Mito_OXPHOS,8,6,0.0393714151091777,-0.0524952201455706,0.0918666352547483,0.477675023985904,sensitivity_support,0.477675023985904
+exclude_varicocele,Obstructive azoospermia; Normal,Spermatid_signature_score,8,4,-0.714844820264664,0.842134164243957,-1.55697898450862,0.00847480189215383,sensitivity_support,0.015537136802282
+exclude_varicocele,Obstructive azoospermia; Normal,Spermatocyte_signature_score,8,4,-0.510702911646165,0.579017411840289,-1.08972032348645,0.202730170646522,sensitivity_support,0.247781319679083
+exclude_varicocele,Obstructive azoospermia; Normal,Macrophage_signature_score,8,4,0.5170713906693,-0.712349817543041,1.22942120821234,0.00847480189215383,sensitivity_support,0.015537136802282
+exclude_varicocele,Obstructive azoospermia; Normal,Myoid_Stromal_signature_score,8,4,0.40668869749018,-0.446573100062605,0.853261797552785,0.0337522229559557,sensitivity_support,0.0464093065644391
+exclude_varicocele,Obstructive azoospermia; Normal,germline_axis_original,8,4,-0.74546037247433,0.929342404431222,-1.67480277690555,0.00847480189215383,sensitivity_support,0.015537136802282
+exclude_varicocele,Obstructive azoospermia; Normal,stromal_immune_axis_original,8,4,0.653638352931595,-0.820035934381756,1.47367428731335,0.00847480189215383,sensitivity_support,0.015537136802282
+exclude_varicocele,Obstructive azoospermia; Normal,remodeling_axis_original,8,4,0.749884039025427,-0.937625680498037,1.68750971952346,0.00847480189215383,sensitivity_support,0.015537136802282
+exclude_varicocele,Obstructive azoospermia; Normal,Germ_cell_meiosis,8,4,-0.661759785921983,0.811590981435628,-1.47335076735761,0.00847480189215383,sensitivity_support,0.015537136802282
+exclude_varicocele,Obstructive azoospermia; Normal,BTB_niche,8,4,0.262101811817242,-0.401922958003888,0.664024769821131,0.0337522229559557,sensitivity_support,0.0464093065644391
+exclude_varicocele,Obstructive azoospermia; Normal,Stress_senescence,8,4,0.270483520365399,-0.0652919997919173,0.335775520157316,0.55221422203415,sensitivity_support,0.607435644237565
+exclude_varicocele,Obstructive azoospermia; Normal,Mito_OXPHOS,8,4,0.0393714151091777,0.0283174109130994,0.0110540041960783,0.79890666964327,sensitivity_support,0.79890666964327
+oa_only_descriptive,Obstructive azoospermia,Spermatid_signature_score,8,2,-0.714844820264664,0.608218755370769,-1.32306357563543,0.0501861867689753,descriptive_only,0.0920080090764547
+oa_only_descriptive,Obstructive azoospermia,Spermatocyte_signature_score,8,2,-0.510702911646165,0.581839348385203,-1.09254226003137,0.360765350584501,descriptive_only,0.440935428492168
+oa_only_descriptive,Obstructive azoospermia,Macrophage_signature_score,8,2,0.5170713906693,-0.698906934965231,1.21597832563453,0.0501861867689753,descriptive_only,0.0920080090764547
+oa_only_descriptive,Obstructive azoospermia,Myoid_Stromal_signature_score,8,2,0.40668869749018,-0.713793127808993,1.12048182529917,0.0896480554401582,descriptive_only,0.140875515691677
+oa_only_descriptive,Obstructive azoospermia,germline_axis_original,8,2,-0.74546037247433,0.903713594656554,-1.64917396713088,0.0501861867689753,descriptive_only,0.0920080090764547
+oa_only_descriptive,Obstructive azoospermia,stromal_immune_axis_original,8,2,0.653638352931595,-0.999604717776771,1.65324307070837,0.0501861867689753,descriptive_only,0.0920080090764547
+oa_only_descriptive,Obstructive azoospermia,remodeling_axis_original,8,2,0.749884039025427,-1.02013388888226,1.77001792790769,0.0501861867689753,descriptive_only,0.0920080090764547
+oa_only_descriptive,Obstructive azoospermia,Germ_cell_meiosis,8,2,-0.661759785921983,0.780086697021771,-1.44184648294375,0.0501861867689753,descriptive_only,0.0920080090764547
+oa_only_descriptive,Obstructive azoospermia,BTB_niche,8,2,0.262101811817242,-0.484996064748231,0.747097876565474,0.239985043047545,descriptive_only,0.329979434190374
+oa_only_descriptive,Obstructive azoospermia,Stress_senescence,8,2,0.270483520365399,-0.082761381668137,0.353244902033536,0.896124777972845,descriptive_only,0.896124777972845
+oa_only_descriptive,Obstructive azoospermia,Mito_OXPHOS,8,2,0.0393714151091777,-0.00301319336863765,0.0423846084778154,0.695298566782637,descriptive_only,0.764828423460901
+normal_only_descriptive,Normal,Spermatid_signature_score,8,2,-0.714844820264664,1.07604957311715,-1.79089439338181,0.0501861867689753,descriptive_only,0.0788640077798183
+normal_only_descriptive,Normal,Spermatocyte_signature_score,8,2,-0.510702911646165,0.576195475295376,-1.08689838694154,0.360765350584501,descriptive_only,0.440935428492168
+normal_only_descriptive,Normal,Macrophage_signature_score,8,2,0.5170713906693,-0.725792700120852,1.24286409079015,0.0501861867689753,descriptive_only,0.0788640077798183
+normal_only_descriptive,Normal,Myoid_Stromal_signature_score,8,2,0.40668869749018,-0.179353072316217,0.586041769806397,0.150962319760252,descriptive_only,0.207573189670347
+normal_only_descriptive,Normal,germline_axis_original,8,2,-0.74546037247433,0.954971214205891,-1.70043158668022,0.0501861867689753,descriptive_only,0.0788640077798183
+normal_only_descriptive,Normal,stromal_immune_axis_original,8,2,0.653638352931595,-0.64046715098674,1.29410550391834,0.0501861867689753,descriptive_only,0.0788640077798183
+normal_only_descriptive,Normal,remodeling_axis_original,8,2,0.749884039025427,-0.855117472113814,1.60500151113924,0.0501861867689753,descriptive_only,0.0788640077798183
+normal_only_descriptive,Normal,Germ_cell_meiosis,8,2,-0.661759785921983,0.843095265849485,-1.50485505177147,0.0501861867689753,descriptive_only,0.0788640077798183
+normal_only_descriptive,Normal,BTB_niche,8,2,0.262101811817242,-0.318849851259545,0.580951663076787,0.0501861867689753,descriptive_only,0.0788640077798183
+normal_only_descriptive,Normal,Stress_senescence,8,2,0.270483520365399,-0.0478226179156975,0.318306138281096,0.513890891257714,descriptive_only,0.565279980383485
+normal_only_descriptive,Normal,Mito_OXPHOS,8,2,0.0393714151091777,0.0596480151948365,-0.0202766000856588,1,descriptive_only,1

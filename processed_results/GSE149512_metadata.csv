@@ -1,0 +1,18 @@
+sample,title,characteristics_1,characteristics_2,characteristics_3,characteristics_4,lz_id,subtype,disease_state,group
+GSM4504181,LZ002 (AZFa_Del),disease state: Non -obstructive azoospermia (NOA),tissue: testis,condition: pathologic,group: AZFa_Del,LZ002,AZFa_Del,Non -obstructive azoospermia (NOA),NOA
+GSM4504182,LZ003 (Adult_1),disease state: normal spermatogenesis,tissue: testis,condition: physiologic,group: Adult_1,LZ003,Adult_1,normal spermatogenesis,Normal
+GSM4504183,LZ004 (KS_1),disease state: Non -obstructive azoospermia (NOA),tissue: testis,condition: pathologic,group: KS_1,LZ004,KS_1,Non -obstructive azoospermia (NOA),NOA
+GSM4504184,LZ005 (8 yo),disease state: normal spermatogenesis,tissue: testis,condition: physiologic,group: 8 yo,LZ005,8 yo,normal spermatogenesis,Normal
+GSM4504185,LZ007 (Adult_2),disease state: Non -obstructive azoospermia (NOA),tissue: testis,condition: pathologic,group: Adult_2,LZ007,Adult_2,Non -obstructive azoospermia (NOA),Normal
+GSM4504186,LZ008 (11 yo),disease state: normal spermatogenesis,tissue: testis,condition: physiologic,group: 11 yo,LZ008,11 yo,normal spermatogenesis,Normal
+GSM4504187,LZ009 (5 yo),disease state: normal spermatogenesis,tissue: testis,condition: physiologic,group: 5 yo,LZ009,5 yo,normal spermatogenesis,Normal
+GSM4504188,LZ010 (KS_2),disease state: Non -obstructive azoospermia (NOA),tissue: testis,condition: pathologic,group: KS_2,LZ010,KS_2,Non -obstructive azoospermia (NOA),NOA
+GSM4504189,LZ011 (2 yo),disease state: normal spermatogenesis,tissue: testis,condition: physiologic,group: 2 yo,LZ011,2 yo,normal spermatogenesis,Normal
+GSM4504190,LZ012 (KS_3),disease state: Non -obstructive azoospermia (NOA),tissue: testis,condition: pathologic,group: KS_3,LZ012,KS_3,Non -obstructive azoospermia (NOA),NOA
+GSM4504191,LZ013 (Adult_3),disease state: normal spermatogenesis,tissue: testis,condition: physiologic,group: Adult_3,LZ013,Adult_3,normal spermatogenesis,Normal
+GSM4504192,LZ014 (Adult_4),disease state: normal spermatogenesis,tissue: testis,condition: physiologic,group: Adult_4,LZ014,Adult_4,normal spermatogenesis,Normal
+GSM4504193,LZ015 (Adult_5),disease state: normal spermatogenesis,tissue: testis,condition: physiologic,group: Adult_5,LZ015,Adult_5,normal spermatogenesis,Normal
+GSM4504194,LZ016 (17 yo),disease state: normal spermatogenesis,tissue: testis,condition: physiologic,group: 17 yo,LZ016,17 yo,normal spermatogenesis,Normal
+GSM4504195,LZ017 (iNOA_1),disease state: Non -obstructive azoospermia (NOA),tissue: testis,condition: pathologic,group: iNOA_1,LZ017,iNOA_1,Non -obstructive azoospermia (NOA),NOA
+GSM4504196,LZ018 (iNOA_2),disease state: Non -obstructive azoospermia (NOA),tissue: testis,condition: pathologic,group: iNOA_2,LZ018,iNOA_2,Non -obstructive azoospermia (NOA),NOA
+GSM4504197,LZ019 (iNOA_3),disease state: Non -obstructive azoospermia (NOA),tissue: testis,condition: pathologic,group: iNOA_3,LZ019,iNOA_3,Non -obstructive azoospermia (NOA),NOA

@@ -1,0 +1,9 @@
+x,title,note,fill
+0.75,1. Germline,"Estimate retained
+spermatogenesis",#D9E6F2
+2.15,2. Somatic/stromal,"Quantify replacement
+before pathways",#E8D0C8
+3.55,3. Arrest subtype,"Separate SP_NOA
+from rST_NOA",#F1D6A9
+4.95,4. Validation,"Keep Sertoli/BTB/mito
+as hypotheses",#D9D9D9

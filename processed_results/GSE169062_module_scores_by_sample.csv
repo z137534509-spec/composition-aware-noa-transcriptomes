@@ -1,0 +1,5 @@
+sample,donor,analysis_group,Germline_retention_module,Stromal_ECM_module,Immune_inflammation_module,Senescence_DNA_damage_module,Sertoli_support_module,Leydig_steroidogenesis_module
+I1,Infertile1,Idiopathic infertility,0.04177692,1.1748289,0.19249415,0.3387666,0.080928795,0.43431252
+I2,Infertile2,Idiopathic infertility,1.0175693,0.5322675,0.061909188,0.13399099,0.1193361,0.08587514
+K1,Klinefelter1,KS,0.0027936436,1.1341041,0.20873371,0.45586973,0.13408609,0.23647545
+K2,Klinefelter2,KS,0.0056113773,1.2568942,0.26435128,0.60166115,0.14670262,0.2471861
