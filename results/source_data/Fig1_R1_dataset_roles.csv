@@ -1,8 +1,8 @@
-dataset,role,comparison,evidence,y
-GSE149512,Single-cell discovery,5 adult normal; 7 NOA donors,Discovery,7
-GSE145467,External OA validation,10 OA; 10 NOA,Validation,6
-GSE9210,External OA validation,11 OA; 47 NOA,Validation,5
-GSE216907,Mixed-control sensitivity,6 mixed controls; 8 NOA,Sensitivity,4
-GSE238078,Spermatocyte exploratory,3 patients per group,Exploratory,3
-GSE154535,Descriptive single-cell support,3 iNOA; 1 OA donors,Exploratory,2
-GSE169062,Pathology-context support,2 Klinefelter; 2 idiopathic donors,Exploratory,1
+dataset,role,comparison,evidence,y,evidence_colour
+GSE149512,Single-cell discovery,5 adult normal; 7 NOA donors,Discovery,7,#4C78A8
+GSE145467,External OA validation,10 OA; 10 NOA,Validation,6,#2C7FB8
+GSE9210,External OA validation,11 OA; 47 NOA,Validation,5,#2C7FB8
+GSE216907,Mixed-control sensitivity,6 mixed controls; 8 NOA,Sensitivity,4,#C77800
+GSE238078,Spermatocyte exploratory,3 patients per group,Exploratory,3,#8A8A8A
+GSE154535,Descriptive single-cell support,3 iNOA; 1 OA donors,Exploratory,2,#8A8A8A
+GSE169062,Pathology-context support,2 Klinefelter; 2 idiopathic donors,Exploratory,1,#8A8A8A

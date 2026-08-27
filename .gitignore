@@ -10,3 +10,7 @@ Thumbs.db
 *.temp
 raw_data/
 downloaded_data/
+
+# R scripts are run from the repository root; this directory is a duplicate
+# created only when a script is launched from code/.
+code/results/

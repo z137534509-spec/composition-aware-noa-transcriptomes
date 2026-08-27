@@ -224,26 +224,30 @@ figure_long <- melt(
 )
 figure_long[, score := factor(score,
   levels = score_cols,
-  labels = c("Germline signature", "Stromal/macrophage-associated signature", "Tissue-state signature")
+  labels = c("Germline", "Stromal/macrophage", "Tissue-state")
 )]
 
 palette <- c(OA = "#6E6E6E", NOA = "#2C7FB8")
 figure_plot <- ggplot(figure_long, aes(x = group, y = value, colour = group)) +
-  geom_boxplot(aes(fill = group), outlier.shape = NA, alpha = 0.12, linewidth = 0.35, width = 0.52) +
-  geom_jitter(width = 0.10, height = 0, size = 1.65, alpha = 0.85) +
-  facet_grid(score ~ cohort_label, scales = "free_y") +
+  geom_boxplot(aes(fill = group), outlier.shape = NA, alpha = 0.10, linewidth = 0.38, width = 0.48) +
+  geom_jitter(width = 0.08, height = 0, size = 1.55, alpha = 0.82) +
+  facet_grid(score ~ cohort_label, scales = "free_y", switch = "y") +
   scale_colour_manual(values = palette) +
   scale_fill_manual(values = palette) +
-  labs(x = NULL, y = "Within-sample rank-based signature score") +
+  labs(x = NULL, y = "Rank-based score") +
   theme_classic(base_size = 7, base_family = "Arial") +
   theme(
     legend.position = "none",
-    strip.background = element_rect(fill = "#F2F2F2", colour = "#B3B3B3", linewidth = 0.25),
-    strip.text = element_text(face = "bold", size = 6.5),
+    strip.background = element_blank(),
+    strip.placement = "outside",
+    strip.text.x = element_text(face = "bold", size = 6.5, margin = margin(b = 2.5)),
+    strip.text.y.left = element_text(face = "bold", size = 5.9, angle = 0, margin = margin(r = 1.5)),
     axis.line = element_line(linewidth = 0.3),
     axis.ticks = element_line(linewidth = 0.3),
     axis.text = element_text(size = 6),
-    axis.title = element_text(size = 6.5)
+    axis.title = element_text(size = 6.5),
+    panel.spacing = unit(6, "pt"),
+    panel.spacing.x = unit(4, "pt")
   )
 
 save_figure <- function(plot, base, width_mm = 183, height_mm = 125) {
@@ -255,6 +259,6 @@ save_figure <- function(plot, base, width_mm = 183, height_mm = 125) {
   ragg::agg_tiff(paste0(base, ".tiff"), width = w, height = h, units = "in", res = 600, compression = "lzw")
   print(plot); dev.off()
 }
-save_figure(figure_plot, "results/figures/Figure_external_OA_validation")
+save_figure(figure_plot, "results/figures/Figure_external_OA_validation", height_mm = 118)
 
 message("External OA validation completed: ", Sys.time())
