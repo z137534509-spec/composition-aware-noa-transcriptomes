@@ -4,7 +4,7 @@ This repository supports the revised manuscript, **“Composition-aware analysis
 
 ## Archived release
 
-The R1 release is permanently archived in Zenodo: **DOI: [10.5281/zenodo.22131656](https://doi.org/10.5281/zenodo.22131656)** (version `v1.0.1-r1`).
+The R1 release is permanently archived in Zenodo: **DOI: [10.5281/zenodo.22160232](https://doi.org/10.5281/zenodo.22160232)** (version `v1.0.2-r1`).
 
 ## Revision analyses included
 
